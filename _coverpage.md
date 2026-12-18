@@ -7,4 +7,4 @@
 > Create, Share and Collaborate
 
 [Explore](#home)
-[GitHub](https://github.com/hibbitts-design/docsify-this-multiple-page-site)
+[GitHub](https://github.com/hibbitts-design/docsify-this-multiple-page-basic-site)
